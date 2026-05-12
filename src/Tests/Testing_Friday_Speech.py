@@ -16,4 +16,4 @@ def friday_say(text, coral_ip="192.168.1.8"):
 
 # Teste rápido
 if __name__ == "__main__":
-    friday_say("Holy Fuck")
+    friday_say("Hello there")
