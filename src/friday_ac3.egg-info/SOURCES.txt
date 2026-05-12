@@ -1,0 +1,5 @@
+setup.py
+src/friday_ac3.egg-info/PKG-INFO
+src/friday_ac3.egg-info/SOURCES.txt
+src/friday_ac3.egg-info/dependency_links.txt
+src/friday_ac3.egg-info/top_level.txt
